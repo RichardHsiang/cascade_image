@@ -1,0 +1,591 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXContainerItemProxy section */
+		B4F538922FA440C600126D61 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = B4F5387A2FA440C500126D61 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = B4F538812FA440C500126D61;
+			remoteInfo = cascade_image;
+		};
+		B4F5389C2FA440C600126D61 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = B4F5387A2FA440C500126D61 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = B4F538812FA440C500126D61;
+			remoteInfo = cascade_image;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		B4F538822FA440C500126D61 /* cascade_image.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = cascade_image.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		B4F538912FA440C600126D61 /* cascade_imageTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = cascade_imageTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		B4F5389B2FA440C600126D61 /* cascade_imageUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = cascade_imageUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		B4F538842FA440C500126D61 /* cascade_image */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = cascade_image;
+			sourceTree = "<group>";
+		};
+		B4F538942FA440C600126D61 /* cascade_imageTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = cascade_imageTests;
+			sourceTree = "<group>";
+		};
+		B4F5389E2FA440C600126D61 /* cascade_imageUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = cascade_imageUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		B4F5387F2FA440C500126D61 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B4F5388E2FA440C600126D61 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B4F538982FA440C600126D61 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		B4F538792FA440C500126D61 = {
+			isa = PBXGroup;
+			children = (
+				B4F538842FA440C500126D61 /* cascade_image */,
+				B4F538942FA440C600126D61 /* cascade_imageTests */,
+				B4F5389E2FA440C600126D61 /* cascade_imageUITests */,
+				B4F538832FA440C500126D61 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		B4F538832FA440C500126D61 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				B4F538822FA440C500126D61 /* cascade_image.app */,
+				B4F538912FA440C600126D61 /* cascade_imageTests.xctest */,
+				B4F5389B2FA440C600126D61 /* cascade_imageUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		B4F538812FA440C500126D61 /* cascade_image */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B4F538A52FA440C600126D61 /* Build configuration list for PBXNativeTarget "cascade_image" */;
+			buildPhases = (
+				B4F5387E2FA440C500126D61 /* Sources */,
+				B4F5387F2FA440C500126D61 /* Frameworks */,
+				B4F538802FA440C500126D61 /* Resources */,
+				AABBCC001122334455667788 /* Copy Embedded Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				B4F538842FA440C500126D61 /* cascade_image */,
+			);
+			name = cascade_image;
+			packageProductDependencies = (
+			);
+			productName = cascade_image;
+			productReference = B4F538822FA440C500126D61 /* cascade_image.app */;
+			productType = "com.apple.product-type.application";
+		};
+		B4F538902FA440C600126D61 /* cascade_imageTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B4F538A82FA440C600126D61 /* Build configuration list for PBXNativeTarget "cascade_imageTests" */;
+			buildPhases = (
+				B4F5388D2FA440C600126D61 /* Sources */,
+				B4F5388E2FA440C600126D61 /* Frameworks */,
+				B4F5388F2FA440C600126D61 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				B4F538932FA440C600126D61 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				B4F538942FA440C600126D61 /* cascade_imageTests */,
+			);
+			name = cascade_imageTests;
+			packageProductDependencies = (
+			);
+			productName = cascade_imageTests;
+			productReference = B4F538912FA440C600126D61 /* cascade_imageTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		B4F5389A2FA440C600126D61 /* cascade_imageUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B4F538AB2FA440C600126D61 /* Build configuration list for PBXNativeTarget "cascade_imageUITests" */;
+			buildPhases = (
+				B4F538972FA440C600126D61 /* Sources */,
+				B4F538982FA440C600126D61 /* Frameworks */,
+				B4F538992FA440C600126D61 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				B4F5389D2FA440C600126D61 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				B4F5389E2FA440C600126D61 /* cascade_imageUITests */,
+			);
+			name = cascade_imageUITests;
+			packageProductDependencies = (
+			);
+			productName = cascade_imageUITests;
+			productReference = B4F5389B2FA440C600126D61 /* cascade_imageUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		B4F5387A2FA440C500126D61 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2640;
+				LastUpgradeCheck = 2640;
+				TargetAttributes = {
+					B4F538812FA440C500126D61 = {
+						CreatedOnToolsVersion = 26.4.1;
+					};
+					B4F538902FA440C600126D61 = {
+						CreatedOnToolsVersion = 26.4.1;
+						TestTargetID = B4F538812FA440C500126D61;
+					};
+					B4F5389A2FA440C600126D61 = {
+						CreatedOnToolsVersion = 26.4.1;
+						TestTargetID = B4F538812FA440C500126D61;
+					};
+				};
+			};
+			buildConfigurationList = B4F5387D2FA440C500126D61 /* Build configuration list for PBXProject "cascade_image" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = B4F538792FA440C500126D61;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = B4F538832FA440C500126D61 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				B4F538812FA440C500126D61 /* cascade_image */,
+				B4F538902FA440C600126D61 /* cascade_imageTests */,
+				B4F5389A2FA440C600126D61 /* cascade_imageUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		B4F538802FA440C500126D61 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B4F5388F2FA440C600126D61 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B4F538992FA440C600126D61 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		AABBCC001122334455667788 /* Copy Embedded Resources */ = {
+			isa = PBXShellScriptBuildPhase;
+			alwaysOutOfDate = 1;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputPaths = (
+				"$(PROJECT_DIR)/EmbeddedResources",
+			);
+			name = "Copy Embedded Resources";
+			outputPaths = (
+				"$(BUILT_PRODUCTS_DIR)/$(CONTENTS_FOLDER_PATH)/EmbeddedResources",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "# Copy EmbeddedResources to app bundle\nEMBEDDED_SRC=\"${PROJECT_DIR}/EmbeddedResources\"\nAPP_BUNDLE=\"${BUILT_PRODUCTS_DIR}/${CONTENTS_FOLDER_PATH}\"\n\nif [ -d \"$EMBEDDED_SRC\" ]; then\n    echo \"Copying embedded resources to bundle...\"\n    echo \"  APP_BUNDLE: $APP_BUNDLE\"\n    echo \"  BUILT_PRODUCTS_DIR: $BUILT_PRODUCTS_DIR\"\n    echo \"  CONFIGURATION: $CONFIGURATION\"\n    EMBEDDED_DST=\"$APP_BUNDLE/EmbeddedResources\"\n    rm -rf \"$EMBEDDED_DST\" 2>/dev/null\n    mkdir -p \"$EMBEDDED_DST\"\n    if [ -d \"$EMBEDDED_SRC/ComfyUI\" ]; then\n        cp -R \"$EMBEDDED_SRC/ComfyUI\" \"$EMBEDDED_DST/ComfyUI\"\n        echo \"  ComfyUI: $(du -sh $EMBEDDED_DST/ComfyUI | cut -f1)\"\n    fi\n    if [ -d \"$EMBEDDED_SRC/Python\" ]; then\n        cp -RL \"$EMBEDDED_SRC/Python\" \"$EMBEDDED_DST/Python\"\n        echo \"  Python: $(du -sh $EMBEDDED_DST/Python | cut -f1)\"\n    fi\n    echo \"Bundle size: $(du -sh $APP_BUNDLE/.. 2>/dev/null | cut -f1)\"\n    # For Archive: also copy to INSTALL_DIR if it exists and differs from BUILT_PRODUCTS_DIR\n    if [ -n \"$INSTALL_DIR\" ] && [ \"$INSTALL_DIR\" != \"$BUILT_PRODUCTS_DIR\" ]; then\n        INSTALL_APP_BUNDLE=\"$INSTALL_DIR/${CONTENTS_FOLDER_PATH}\"\n        if [ -d \"$INSTALL_APP_BUNDLE\" ]; then\n            INSTALL_EMBEDDED_DST=\"$INSTALL_APP_BUNDLE/EmbeddedResources\"\n            echo \"Also copying to INSTALL_DIR: $INSTALL_DIR\"\n            rm -rf \"$INSTALL_EMBEDDED_DST\" 2>/dev/null\n            mkdir -p \"$INSTALL_EMBEDDED_DST\"\n            if [ -d \"$EMBEDDED_SRC/ComfyUI\" ]; then\n                cp -R \"$EMBEDDED_SRC/ComfyUI\" \"$INSTALL_EMBEDDED_DST/ComfyUI\"\n            fi\n            if [ -d \"$EMBEDDED_SRC/Python\" ]; then\n                cp -RL \"$EMBEDDED_SRC/Python\" \"$INSTALL_EMBEDDED_DST/Python\"\n            fi\n            echo \"Install bundle size: $(du -sh $INSTALL_APP_BUNDLE/.. 2>/dev/null | cut -f1)\"\n        fi\n    fi\nelse\n    echo \"Warning: EmbeddedResources not found at $EMBEDDED_SRC\"\nfi\n";
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		B4F5387E2FA440C500126D61 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B4F5388D2FA440C600126D61 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B4F538972FA440C600126D61 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		B4F538932FA440C600126D61 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = B4F538812FA440C500126D61 /* cascade_image */;
+			targetProxy = B4F538922FA440C600126D61 /* PBXContainerItemProxy */;
+		};
+		B4F5389D2FA440C600126D61 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = B4F538812FA440C500126D61 /* cascade_image */;
+			targetProxy = B4F5389C2FA440C600126D61 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		B4F538A32FA440C600126D61 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 26.4;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		B4F538A42FA440C600126D61 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 26.4;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+		B4F538A62FA440C600126D61 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = cascade_image/cascade_image.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_APP_SANDBOX = NO;
+				ENABLE_PREVIEWS = YES;
+				ENABLE_USER_SELECTED_FILES = readwrite;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.graphics-design";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 13.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "hsiang.cascade-image";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				REGISTER_APP_GROUPS = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		B4F538A72FA440C600126D61 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = cascade_image/cascade_image.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_APP_SANDBOX = NO;
+				ENABLE_PREVIEWS = YES;
+				ENABLE_USER_SELECTED_FILES = readwrite;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.graphics-design";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 13.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "hsiang.cascade-image";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				REGISTER_APP_GROUPS = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		B4F538A92FA440C600126D61 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 13.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "hsiang.cascade-imageTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/cascade_image.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/cascade_image";
+			};
+			name = Debug;
+		};
+		B4F538AA2FA440C600126D61 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 13.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "hsiang.cascade-imageTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/cascade_image.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/cascade_image";
+			};
+			name = Release;
+		};
+		B4F538AC2FA440C600126D61 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "hsiang.cascade-imageUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TEST_TARGET_NAME = cascade_image;
+			};
+			name = Debug;
+		};
+		B4F538AD2FA440C600126D61 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "hsiang.cascade-imageUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TEST_TARGET_NAME = cascade_image;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		B4F5387D2FA440C500126D61 /* Build configuration list for PBXProject "cascade_image" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B4F538A32FA440C600126D61 /* Debug */,
+				B4F538A42FA440C600126D61 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		B4F538A52FA440C600126D61 /* Build configuration list for PBXNativeTarget "cascade_image" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B4F538A62FA440C600126D61 /* Debug */,
+				B4F538A72FA440C600126D61 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		B4F538A82FA440C600126D61 /* Build configuration list for PBXNativeTarget "cascade_imageTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B4F538A92FA440C600126D61 /* Debug */,
+				B4F538AA2FA440C600126D61 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		B4F538AB2FA440C600126D61 /* Build configuration list for PBXNativeTarget "cascade_imageUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B4F538AC2FA440C600126D61 /* Debug */,
+				B4F538AD2FA440C600126D61 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = B4F5387A2FA440C500126D61 /* Project object */;
+}

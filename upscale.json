@@ -1,0 +1,178 @@
+{
+  "id": "37e0a246-a41d-4d79-9a1d-d5f71f403625",
+  "revision": 0,
+  "last_node_id": 10,
+  "last_link_id": 12,
+  "nodes": [
+    {
+      "id": 10,
+      "type": "LoadImage",
+      "pos": [
+        -295.1335793267297,
+        -33.82867564161597
+      ],
+      "size": [
+        399.3426878589048,
+        339.34283490609914
+      ],
+      "flags": {},
+      "order": 0,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": [
+            12
+          ]
+        },
+        {
+          "name": "MASK",
+          "type": "MASK",
+          "links": null
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "LoadImage"
+      },
+      "widgets_values": [
+        "cascade_1777626160.png",
+        "image"
+      ]
+    },
+    {
+      "id": 9,
+      "type": "PreviewImage",
+      "pos": [
+        574.9693514969948,
+        -43.85622455315014
+      ],
+      "size": [
+        767.9639174599371,
+        465.9791081183887
+      ],
+      "flags": {},
+      "order": 2,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "images",
+          "type": "IMAGE",
+          "link": 11
+        }
+      ],
+      "outputs": [],
+      "properties": {
+        "Node name for S&R": "PreviewImage"
+      },
+      "widgets_values": []
+    },
+    {
+      "id": 2,
+      "type": "SUPIR_Upscale",
+      "pos": [
+        134.8424631881097,
+        -47.64648205451407
+      ],
+      "size": [
+        400,
+        834
+      ],
+      "flags": {},
+      "order": 1,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "image",
+          "type": "IMAGE",
+          "link": 12
+        },
+        {
+          "name": "captions",
+          "shape": 7,
+          "type": "STRING",
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "name": "upscaled_image",
+          "type": "IMAGE",
+          "links": [
+            11
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "SUPIR_Upscale",
+        "cnr_id": "comfyui-supir",
+        "ver": "6fe7a3f856ace353ea13c93b8f9c4f757354eed6"
+      },
+      "widgets_values": [
+        "SUPIR-v0F_fp16.safetensors",
+        "sdxl 1.0/工业设计电商产品Industrial Design Checkpoint模型下载网盘分享/drowIDIndustrial_v24.safetensors",
+        9999,
+        "fixed",
+        "lanczos",
+        2,
+        10,
+        -1,
+        4,
+        "high quality, detailed",
+        "bad quality, blurry, messy",
+        5,
+        1.003,
+        1,
+        4,
+        0,
+        "Wavelet",
+        true,
+        true,
+        512,
+        64,
+        "auto",
+        "auto",
+        1,
+        true,
+        1024,
+        512,
+        false,
+        false,
+        "RestoreDPMPP2MSampler"
+      ]
+    }
+  ],
+  "links": [
+    [
+      11,
+      2,
+      0,
+      9,
+      0,
+      "IMAGE"
+    ],
+    [
+      12,
+      10,
+      0,
+      2,
+      0,
+      "IMAGE"
+    ]
+  ],
+  "groups": [],
+  "config": {},
+  "extra": {
+    "workflowRendererVersion": "LG",
+    "ds": {
+      "scale": 0.8616886415842859,
+      "offset": [
+        846.8844984590363,
+        719.9904560881159
+      ]
+    },
+    "frontendVersion": "1.36.14"
+  },
+  "version": 0.4
+}

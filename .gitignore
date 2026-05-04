@@ -1,0 +1,49 @@
+# Xcode
+.DS_Store
+*/build/*
+*.pbxuser
+!default.pbxuser
+*.mode1v3
+!default.mode1v3
+*.mode2v3
+!default.mode2v3
+*.perspectivev3
+!default.perspectivev3
+xcuserdata/
+project.xcworkspace/
+xcshareddata/
+swiftpm/
+
+# DerivedData & Build products
+DerivedData/
+build/
+*.xcodeproj/xcuserdata/
+
+# CocoaPods (if used)
+Pods/
+
+# Python cache & bytecode
+EmbeddedResources/**/__pycache__/
+EmbeddedResources/**/*.pyc
+EmbeddedResources/**/.git/
+EmbeddedResources/**/.github/
+EmbeddedResources/**/tests/
+EmbeddedResources/**/tests-unit/
+EmbeddedResources/**/notebooks/
+EmbeddedResources/**/alembic_db/
+EmbeddedResources/**/*.pyc
+
+# macOS
+*.swp
+*~
+*~.nib
+*.lock
+*.orig
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.workspace
+custom_nodes/ComfyUI-GGUF/
+custom_nodes/ComfyUI-SUPIR/
