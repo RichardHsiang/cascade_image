@@ -14,6 +14,7 @@ DerivedData/
 *.ipa
 *.dSYM.zip
 *.dSYM
+*.xcuserstate
 
 # Swift Package Manager
 .build/
@@ -47,6 +48,25 @@ EmbeddedResources/ComfyUI/
 *.swp
 *.swo
 *~
+
+# Development/Testing files
+playground.json
+
+# OS generated files
+Thumbs.db
+Desktop.ini
+*.bak
+*.orig
+*~
+
+# Archive files (unless in ThirdParty)
+*.tar.gz
+*.tar.zst
+*.zip
+*.rar
+!ThirdParty/*.tar.zst
+!ThirdParty/*.tar.gz
+!ThirdParty/*.zip
 
 # GitHub Publisher config
 .github-publisher/
